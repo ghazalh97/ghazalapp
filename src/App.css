@@ -1,0 +1,148 @@
+/* =====================
+   NAVBAR
+===================== */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(10px);
+  display: flex;
+  gap: 32px;
+  padding: 16px 40px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.link {
+  font-size: 16px;
+  font-weight: 500;
+  color: #4b5563;
+  transition: all 0.2s ease;
+}
+
+.link:hover {
+  color: #1e8f6f;
+}
+
+.link.active {
+  color: #1e8f6f;
+  font-weight: 600;
+  border-bottom: 2px solid #1e8f6f;
+  padding-bottom: 4px;
+}
+
+/* =====================
+   PAGE WRAPPER
+===================== */
+.page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 24px;
+}
+
+.page h1 {
+  font-size: 34px;
+  margin-bottom: 12px;
+  letter-spacing: -0.5px;
+}
+
+.page p {
+  font-size: 16px;
+  color: #4b5563;
+  margin-bottom: 28px;
+}
+
+/* =====================
+   GRID (PRODUCT LIST)
+===================== */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 28px;
+}
+
+/* =====================
+   CARD
+===================== */
+.card {
+  background: #ffffff;
+  padding: 22px;
+  border-radius: 16px;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 36px rgba(0, 0, 0, 0.08);
+}
+
+.card h2,
+.card h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.card span {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  color: #1e8f6f;
+  margin-bottom: 12px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #4b5563;
+}
+
+/* =====================
+   BUTTONS
+===================== */
+.btn {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 10px 20px;
+  background: linear-gradient(135deg, #1e8f6f, #3bb78f);
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 999px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn:hover {
+  transform: scale(1.06);
+  box-shadow: 0 10px 20px rgba(30, 143, 111, 0.35);
+}
+
+/* =====================
+   NOT FOUND PAGE
+===================== */
+.page h1 {
+  font-size: 40px;
+}
+
+/* =====================
+   RESPONSIVE
+===================== */
+@media (max-width: 768px) {
+  .navbar {
+    justify-content: center;
+    padding: 16px;
+  }
+
+  .page {
+    padding: 28px 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .page h1 {
+    font-size: 26px;
+  }
+
+  .grid {
+    gap: 20px;
+  }
+}
